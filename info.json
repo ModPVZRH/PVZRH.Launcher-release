@@ -1,16 +1,16 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "allowStart": "true",
   
   "announcement": {
-    "Date": "2026-12-22",
-    "SChinese": "## ✨ 1.2.0 更新啦！\n\n### 🎨 全新界面\n\n- 重新设计了游戏首页、整合包、市场和设置页，改善了横屏和大字体下的布局。\n- 首页横幅支持在线更新。图片加载中或加载失败时，会显示内置图片。\n\n### ⚡ 切换与浏览\n\n- 减少了切换标签和从详情页返回列表时的卡顿。返回后可以从上次的位置继续浏览。\n- 旋转屏幕或切换主题后，列表滚动位置和市场筛选条件都会保留。\n- 整合包详情在后台读取，市场里的长篇模组介绍会随滚动逐段显示。\n\n### 🚀 游戏启动\n\n- 新加载页会显示游戏图标和整合包名称。未启用模组时，会标明**纯净模式**。你还可以查看启动阶段、总进度、已复制的文件数和下载量。\n- 再次启动同一整合包时，启动器会复用已校验的运行文件。插件没有变化时，无需重新复制，启动准备更快。\n- 如果上次解压意外中断，启动器会在下次启动时检查并修复不完整的运行环境。\n\n### 🛠️ 修复与兼容性\n\n- 修复了从游戏菜单**正常退出**后，启动器有时仍提示“异常退出”的问题。\n- 改进了 Android 12 上的消息提示兼容性，降低启动闪退风险。**模组仍可照常启用。**\n- 切换整合包后，如果默认路径下缺少 `global-metadata.dat`，启动器会尝试从已安装的游戏中恢复该文件。\n\n---\n\n**感谢大家反馈问题，祝游玩愉快！**",
-    "English": "## ✨ What's new in 1.2.0\n\n### 🎨 A fresh look\n\n- Redesigned the Games, Modpacks, Market, and Settings screens, with better layouts for landscape mode and larger text.\n- The home screen banner can now update online. The built-in image appears while the new banner loads or if it fails to load.\n\n### ⚡ Smoother browsing\n\n- Reduced stutter when switching tabs and returning from details to a list. You can pick up where you left off.\n- Lists keep your scroll position and the Market keeps your filters when you rotate your device or switch themes.\n- Modpack details load in the background, and long mod descriptions in the Market appear section by section as you scroll.\n\n### 🚀 Game startup\n\n- The new loading screen shows the game icon and your modpack name or **Vanilla** mode. You can follow each step, see overall progress, and track files copied and data downloaded.\n- Launching the same modpack again takes less preparation. The launcher reuses verified runtime files and skips copying plugins when they haven’t changed.\n- If extraction is interrupted, the launcher checks for and repairs incomplete runtime files on the next launch.\n\n### 🛠️ Fixes and compatibility\n\n- Fixed a bug that could show a crash alert after you **quit normally** from the in-game menu.\n- Updated how the launcher displays pop-up messages on Android 12 to reduce startup crashes. **You can still enable mods as usual.**\n- If `global-metadata.dat` is missing from its default location after you switch modpacks, the launcher tries to restore it from the installed game.\n\n---\n\n**Thanks for reporting issues, and have fun playing!**"
+    "Date": "2026-12-24",
+    "SChinese": "## ✨ 1.2.1 更新啦！\n\n**建议所有用户更新至 1.2.1。** 本次更新修复了部分设备上的启动闪退和模组加载失败问题。\n\n### 🚀 游戏启动\n\n- 改进了 IL2CPP 初始化流程，减少部分设备启动游戏时的闪退。\n- 启动器会校验 Unity 运行库和配套文件。如果在线文件下载失败或未通过校验，启动器会尝试使用与游戏版本匹配的内置文件。\n- 在多用户设备上，如果当前用户的游戏目录无法写入，启动器会提示你解锁该用户并检查剩余存储空间。\n\n### 🧩 模组与整合包\n\n- 修复了部分设备和 Android 容器中因处理器架构识别错误导致多个模组同时加载失败的问题。\n- 如果有插件加载失败或被跳过，返回启动器时可以看到成功、失败和跳过的插件数量。点击**导出日志**可查看受影响的插件和报错详情。\n- 退出游戏时，如果整合包的配置和日志未能及时保存，启动器会在游戏进程结束后尝试重新保存。\n\n---\n\n**遇到闪退或模组未生效？** 点击游戏页右上角的分享图标导出日志，反馈时请附上日志压缩包。感谢大家的帮助！",
+    "English": "## ✨ What's new in 1.2.1\n\n**We recommend that all users update to 1.2.1.** This release fixes startup crashes and mod loading issues on affected devices.\n\n### 🚀 Game startup\n\n- Improved IL2CPP initialization to reduce startup crashes on affected devices.\n- The launcher checks the Unity runtime and its companion files. If the download or verification fails, the launcher looks for a compatible copy bundled with the app.\n- On devices with multiple users, the launcher now prompts you to unlock the current profile and check free space if it can’t write to the game folder.\n\n### 🧩 Mods and modpacks\n\n- Fixed an issue where the launcher could misidentify the CPU architecture on some devices and in Android containers, causing multiple mods to fail to load.\n- If any plugins fail to load or are skipped, you’ll see how many loaded, failed, or were skipped when you return to the launcher. Tap **Export Logs** to see which plugins were affected and why.\n- If saving your modpack settings and logs times out when you quit, the launcher tries again after the game closes.\n\n---\n\n**Game crashing or mods not loading?** Tap the share icon in the top right of the Games tab and attach the exported ZIP file to your report. Thanks for helping us troubleshoot!"
   },
 
   "urlApk": {
     "github": "https://github.com/ModPVZRH/PVZRH.Android.Launcher/releases/latest/download/app-release.apk",
-    "gh-proxy": "https://drive.uc.cn/s/702b4fd44f1b4?public=1",
+    "gh-proxy": "https://pan.quark.cn/s/42de952fe39b",
     "cos": "null"
   },
   
@@ -35,7 +35,7 @@
     "cos": "null"
   },
 
-  "urlGameBanner": "",
+  "urlGameBanner": "https://raw.giteeusercontent.com/Cosini_r/PVZRH.Launcher-release/raw/main/assets/game_banner.png",
 
   "urlMarket": {
     "backed": "https://mod.ehre.top"
