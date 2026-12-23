@@ -14,7 +14,12 @@
     "cos": "null"
   },
   
+  "unityBuild": "2022.3.62f1c1_b0109b07edb8",
+  "abi": "arm64-v8a",
+  "buildId": "3465ee5266828bfb8e83cf66807dcc78f76b4f02",
   "urlLib": {
+    "sha256": "006cae00803d392171d2dc8b53725b19750045dd0ae7dbd5284264fb97645ad1",
+    "size": 25197056,
     "github": "https://raw.githubusercontent.com/ModPVZRH/PVZRH.Launcher-release/refs/heads/main/2022.3.62f1c1/libunity.so",
     "gh-proxy": "https://download.hayashiume.top/2022.3.62f1c1/libunity.so",
     "offline-mode": true,
@@ -22,6 +27,8 @@
   },
 
   "urlLibSym": {
+    "sha256": "0a5de04b6cf7fff074b691c974f1380fb0a9d3b8618f56bd6fe089efde1c27c4",
+    "size": 10801680,
     "github": "https://raw.githubusercontent.com/ModPVZRH/PVZRH.Launcher-release/refs/heads/main/2022.3.62f1c1/libunity.sym.so",
     "gh-proxy": "https://download.hayashiume.top/2022.3.62f1c1/libunity.sym.so",
     "offline-mode": true,
